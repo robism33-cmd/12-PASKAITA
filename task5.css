@@ -1,0 +1,65 @@
+body {
+  font-family: "Inter" sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+}
+img {
+  display: flex;
+  height: 100%;
+  width: 110vh;
+  justify-self: center;
+  /* align-items: center; */
+  border: 2px solid orange;
+  border-radius: 12px;
+}
+.container {
+  display: block;
+  background-image: linear-gradient(to left, #b8abeb 75%, #574b9200 85%);
+  object-fit: contain;
+  justify-content: center;
+}
+.title {
+  position: sticky;
+  display: flex;
+  width: 100vh;
+  height: 50px;
+  object-fit: cover;
+  justify-self: center;
+  align-items: center;
+  object-fit: fill;
+  background: linear-gradient(to left, #4f4e4e 75%, #afbacb00 100%);
+  /* background-color: #555252; */
+  /* background: linear-gradient(to left, #555252 #afbacb00); */
+  font-size: 42px;
+  border: 2px solid orange;
+  border-radius: 12px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: 0.42px;
+  vertical-align: middle;
+  color: #373636;
+  margin-top: 10px;
+  padding-left: 100px;
+  top: 10px;
+  bottom: 0px;
+}
+.content {
+  display: block;
+  width: 100vh;
+  /* object-fit: cover; */
+  justify-self: center;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.42;
+  line-height: 120%;
+  vertical-align: middle;
+  color: #000000;
+  padding-left: 100px;
+  padding-top: 50px;
+}
+section {
+  margin-top: 20px;
+}

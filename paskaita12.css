@@ -1,0 +1,89 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter" sans-serif;
+  font-size: 128px;
+  color: #000000;
+}
+
+.sekcija {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+#pirmas {
+  background-color: #ffffff;
+}
+
+#antras {
+  background-color: #51cb65;
+}
+#trecias {
+  background-color: #816ef5;
+}
+#ketvirtas {
+  background-color: #ea7b7b;
+}
+#penktas {
+  background-color: #d9d9d9;
+  color: #e41111;
+  /* 5 */
+}
+
+button {
+  color: #e41111;
+  font-size: 15px;
+  margin: 8px 8px;
+  height: 42px;
+  width: 93px;
+  /* padding: 20px; */
+  justify-content: center;
+  border-radius: 18px;
+}
+
+.navigacija {
+  display: flex;
+  bottom: 90px;
+  left: 150px;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  /* justify-items: center; */
+  /* justify-self: left; */
+  /* width: 58px;
+  height: 505px; */
+}
+
+/* .menu {
+  position: fixed;
+  bottom: 90px;
+  left: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+} */
+
+.bi {
+  font-size: 64px;
+  color: gray;
+}
+
+a {
+  display: flex;
+  position: fixed;
+  text-decoration: none;
+  color: orange;
+  border: 2px solid orange;
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin-right: 8px;
+  font-size: 16px;
+  bottom: 70px;
+  left: 1270px;
+}

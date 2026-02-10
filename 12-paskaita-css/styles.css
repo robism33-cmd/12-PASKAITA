@@ -1,0 +1,89 @@
+body {
+  background-color: #131417;
+  color: white;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #222225b2;
+  border-radius: 16px;
+  padding: 65px 72px;
+  width: 550px;
+  position: relative;
+}
+
+h3 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0.42px;
+}
+
+p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+}
+
+button {
+  height: 42px;
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-size: 15px;
+  color: #f17965;
+  border: 2px solid #f17965;
+  font-weight: 600;
+  background: none;
+}
+
+button:hover {
+  background: #f17965;
+  cursor: pointer;
+  color: white;
+}
+
+.megaphone {
+  position: absolute;
+  left: -70px;
+  top: -100px;
+}
+
+.ornaments {
+  position: relative;
+}
+
+.ornaments .blue {
+  width: 114px;
+  height: 114px;
+  border-radius: 50%;
+  background-color: #3e7fe1;
+  position: absolute;
+  right: -75px;
+  bottom: -100px;
+}
+
+.ornaments .orange {
+  width: 62px;
+  height: 62px;
+  background-color: #f0755f;
+  border-radius: 50%;
+  position: absolute;
+  right: -90px;
+  bottom: -50px;
+}
+
+.ornaments .star {
+  position: absolute;
+  right: -100px;
+  bottom: -100px;
+}
